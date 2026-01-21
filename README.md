@@ -3,7 +3,7 @@ This is a personal side-project: a **Digital Cluster** developed using **C++** a
 It is for **educational and learning purposes only**. This is **not a commercial project**, and all design elements have been **modified and adapted**; it is **not a direct copy**.
 
 ## Screenshot
-The following screenshot shows the binary during runtime:
+The following screenshot shows the application during runtime:
 ![Digital Cluster](res/images/digital_cluster_img.png)
 
 
