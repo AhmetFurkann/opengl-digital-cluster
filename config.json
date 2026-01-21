@@ -1,0 +1,9 @@
+{
+    "shaders_dir"        : "res/shaders",
+    "basic_shader"       : "basic.shader",
+    "debug_point_shader" : "debug_point.shader",
+    "mainbar_shader"     : "mainBar.shader",
+    "debug_shader"       : "debug.shader",
+    "quad_debug_shader"  : "quad_debug_shader.shader",
+    "text_shader"        : "text.shader"
+}
